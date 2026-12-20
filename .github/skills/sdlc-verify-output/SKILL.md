@@ -1,6 +1,6 @@
 ---
-mode: agent
-description: "Run shared skill S.04 (independent output verification) on one output file and its inputs, in a fresh chat."
+name: sdlc-verify-output
+description: "Runs the verify-output stage as any agent: writes an S.04 verification record to docs/sdlc/logs/verify-<file>.md. Use when the user types /sdlc-verify-output or asks to run that stage."
 ---
 
 Run this prompt in a fresh chat with no prior context (R4). Apply shared skill S.04 by name: shared-independent-output-verification.

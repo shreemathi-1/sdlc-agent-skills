@@ -1,6 +1,6 @@
 ---
-mode: agent
-description: "A1 advance: record human checkpoint decisions on the board and move items whose stage gate passes."
+name: sdlc-advance
+description: "Runs the advance stage as A1: records human checkpoint decisions in kanban.md and moves items whose gate passes. Use when the user types /sdlc-advance or asks to run that stage."
 ---
 
 Act as agent A1 (Orchestrator). Apply skills a1-checkpoint-manager, a1-stage-gate-check and a1-kanban-update. Read `docs/sdlc/kanban.md` and `.github/sdlc/config.yml`.

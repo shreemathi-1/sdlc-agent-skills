@@ -1,4 +1,4 @@
-# Skill index — phase 1 (77 of 130 planned skills; source: .github/sdlc/plan/skills.csv)
+# Skill index — phase 1 (77 of 130 planned SDLC skills + 12 stage commands; source: .github/sdlc/plan/skills.csv)
 ## A1 — Orchestrator (7)
 - `a1-kanban-update` — A1.01, Kanban update, stage All, checkpoint —
 - `a1-kanban-consistency-check` — A1.02, Kanban consistency check, stage All, checkpoint —
@@ -85,3 +85,16 @@
 - `shared-pull-request-creation` — S.08, Pull request creation, stage Build, checkpoint —
 - `shared-bug-fixing` — S.09, Bug fixing, stage Build, checkpoint —
 - `shared-minimum-ui-ux-checklist` — S.10, Minimum UI/UX checklist, stage Plan, checkpoint —
+## Stage commands (12)
+- `sdlc-bootstrap` — /sdlc-bootstrap, runs as A1, checkpoint —
+- `sdlc-intake` — /sdlc-intake, runs as A1, checkpoint —
+- `sdlc-advance` — /sdlc-advance, runs as A1, checkpoint —
+- `sdlc-understand` — /sdlc-understand, runs as A2, checkpoint CP-01
+- `sdlc-plan-design` — /sdlc-plan-design, runs as A3, checkpoint CP-02
+- `sdlc-plan-architecture` — /sdlc-plan-architecture, runs as A4, checkpoint CP-02, CP-03
+- `sdlc-build-backend` — /sdlc-build-backend, runs as A6, checkpoint —
+- `sdlc-build-frontend` — /sdlc-build-frontend, runs as A5, checkpoint —
+- `sdlc-verify-tests` — /sdlc-verify-tests, runs as A7, checkpoint CP-04
+- `sdlc-verify-review` — /sdlc-verify-review, runs as A8, checkpoint CP-06 at limit
+- `sdlc-release` — /sdlc-release, runs as A8, checkpoint CP-05
+- `sdlc-verify-output` — /sdlc-verify-output, runs as any agent, checkpoint —

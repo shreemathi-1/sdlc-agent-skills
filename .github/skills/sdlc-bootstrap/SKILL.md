@@ -1,6 +1,6 @@
 ---
-mode: agent
-description: "A1.12 project bootstrap: validate .github/sdlc/config.yml, then create docs/sdlc/ and the kanban board."
+name: sdlc-bootstrap
+description: "Runs the bootstrap stage as A1: validates .github/sdlc/config.yml and creates docs/sdlc/ with the kanban board. Use when the user types /sdlc-bootstrap or asks to run that stage."
 ---
 
 Act as agent A1 (Orchestrator). Apply skill a1-project-bootstrap.

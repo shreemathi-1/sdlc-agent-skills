@@ -1,6 +1,6 @@
 ---
-mode: agent
-description: "A4 Plan (architecture) stage: ADRs, architecture, data model, API contract, navigation, tasks; request CP-02 and CP-03."
+name: sdlc-plan-architecture
+description: "Runs the plan-architecture stage as A4: writes ADRs, data model, openapi.yaml and tasks under docs/sdlc/architecture/. Use when the user types /sdlc-plan-architecture or asks to run that stage."
 ---
 
 1. Read docs/sdlc/kanban.md. If the item is not in this stage's entry column, stop. Say which column it is in, which checkpoint is OPEN or not yet recorded, and tell the user to run /sdlc-advance. This stage's entry column: **Design**.

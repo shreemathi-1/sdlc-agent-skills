@@ -1,6 +1,6 @@
 ---
-mode: agent
-description: "A8 Verify (review) stage: code review with severities, checklist, secrets scan, design review, fix loop; CP-06 at the limit."
+name: sdlc-verify-review
+description: "Runs the verify-review stage as A8: writes review, checklist, secrets and loop files under docs/sdlc/review/. Use when the user types /sdlc-verify-review or asks to run that stage."
 ---
 
 1. Read docs/sdlc/kanban.md. If the item is not in this stage's entry column, stop. Say which column it is in, which checkpoint is OPEN or not yet recorded, and tell the user to run /sdlc-advance. This stage's entry column: **Review**.

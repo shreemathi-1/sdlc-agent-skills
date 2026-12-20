@@ -25,6 +25,7 @@ A1 records approved decisions on the board via `/sdlc-advance`. Only A1 writes `
 ## Output rule
 
 Every output file starts with `Skills used:` followed by the names of the skills applied. An output without this line fails verification.
+Commits and PRs use the repo's git user. Never add Co-Authored-By, Generated-with or any AI attribution line.
 
 ## Stage order
 
@@ -37,7 +38,7 @@ Kanban columns: Backlog → Ready → Design → In Progress → Testing → Rev
 - `.github/copilot-instructions.md` — this file.
 - `.github/agents/A1-orchestrator.agent.md … A8-reviewer-release.agent.md` — 8 custom agents.
 - `.github/skills/<folder>/SKILL.md` — 130 skills planned, 77 built in phase 1 (67 agent-owned + 10 shared `shared-*`). Index: `.github/skills/README.md`.
-- `.github/prompts/` — the 12 prompts listed below.
+- `.github/skills/sdlc-*/` — the 12 stage-command skills listed below.
 - `.github/instructions/` — path-scoped rules for `docs/sdlc/**`, `frontend/**`, `backend/**`, `tests/**`.
 - `.github/sdlc/config.yml` — team values; a human fills it; agents read, never write.
 - `.github/sdlc/templates/` — document skeletons. `.github/sdlc/README.md` — install and run guide.
@@ -46,7 +47,7 @@ Kanban columns: Backlog → Ready → Design → In Progress → Testing → Rev
 - `docs/sdlc/inputs/<ID>/` — a human drops the story, epic or screenshots here.
 - `docs/sdlc/{stories,design,architecture,build,tests,review,release,checkpoints,handoffs,logs}/` — agent outputs per stage.
 
-## Prompts
+## Stage commands (sdlc-* skills)
 
 1. `/sdlc-bootstrap` — A1.12: validate config, create docs/sdlc/.
 2. `/sdlc-intake` — A1: record an input, route to A2.

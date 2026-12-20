@@ -1,6 +1,6 @@
 # SDLC Agents
 
-An SDLC agent system for VS Code (GitHub Copilot custom agents, skills and prompts). Give it a user story, an epic or screenshots, and it takes the work through **Understand → Plan → Build → Verify → Release** to a tested, reviewed, release-ready web or mobile app, with a frontend and a backend.
+An SDLC agent system for VS Code (GitHub Copilot custom agents and skills). Give it a user story, an epic or screenshots, and it takes the work through **Understand → Plan → Build → Verify → Release** to a tested, reviewed, release-ready web or mobile app, with a frontend and a backend.
 
 Humans approve every gate. Agents never invent values: anything missing is written `TBD` and raised as a checkpoint.
 
@@ -10,8 +10,7 @@ Humans approve every gate. Agents never invent values: anything missing is writt
 |---|---|
 | `.github/copilot-instructions.md` | Rules R1–R11, folder map and stage order. Every chat reads it |
 | `.github/agents/` | 8 agents (`*.agent.md`): A1 Orchestrator … A8 Reviewer & Release |
-| `.github/skills/` | 77 phase-1 skills, one folder each (`<agent>-<skill>/SKILL.md`). Index: `.github/skills/README.md` |
-| `.github/prompts/` | 12 stage prompts (`/sdlc-*`) |
+| `.github/skills/` | 77 phase-1 skills plus 12 stage-command skills (`sdlc-*`, the `/sdlc-*` commands), one folder each. Index: `.github/skills/README.md` |
 | `.github/instructions/` | Path-scoped rules for `docs/sdlc`, `frontend`, `backend`, `tests` |
 | `.github/sdlc/config.yml` | Team values: approvers, loop limit, Definition of Ready, commands, kanban columns |
 | `.github/sdlc/templates/` | Templates for checkpoints, handoffs, stories, ADRs, test plans, reviews, releases |
@@ -57,7 +56,7 @@ To approve, edit `docs/sdlc/checkpoints/CP-xx-<name>.md`: set `Status: APPROVED`
 5. Put the input in `docs/sdlc/inputs/<ID>/` (`story.md`, `epic.md` or `screenshots/`), then run `/sdlc-intake`.
 6. Run each stage in a new chat and approve its checkpoint:
 
-| Prompt | Agent | Checkpoint |
+| Skill | Agent | Checkpoint |
 |---|---|---|
 | `/sdlc-understand` | A2 | CP-01 (and any CP-07) |
 | `/sdlc-plan-design` | A3 | CP-02 |
@@ -80,7 +79,7 @@ Full text: `.github/copilot-instructions.md`.
 
 - Fill `config.yml`; after CP-03, add the stack and its commands, and install packages.
 - Approve checkpoints, merge PRs, and keep secrets out of the repo (use CI secrets or a vault).
-- Start each stage prompt. Nothing runs in the background.
+- Start each stage skill. Nothing runs in the background.
 
 ## Phases
 

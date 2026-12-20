@@ -1,6 +1,6 @@
 ---
-mode: agent
-description: "A5 Build (frontend) stage: components, screens, state, routes and API wiring for one task."
+name: sdlc-build-frontend
+description: "Runs the build-frontend stage as A5: writes components, screens, state, routes and API wiring under frontend/. Use when the user types /sdlc-build-frontend or asks to run that stage."
 ---
 
 1. Read docs/sdlc/kanban.md. If the item is not in this stage's entry column, stop. Say which column it is in, which checkpoint is OPEN or not yet recorded, and tell the user to run /sdlc-advance. This stage's entry column: **In Progress**.

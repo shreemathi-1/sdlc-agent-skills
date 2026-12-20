@@ -3,7 +3,7 @@
 Source ID: T-01
 Source type: text user story (with requester notes)
 Figma: not provided
-Screenshots: not provided
+Screenshots: /assets/screenshots/image.png
 Requested by: Product Owner
 Date: 2026-10-30
 

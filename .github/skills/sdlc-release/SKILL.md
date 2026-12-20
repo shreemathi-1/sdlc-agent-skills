@@ -1,6 +1,6 @@
 ---
-mode: agent
-description: "A8 Release stage: CI and deploy workflows, changelog, release checklist; request CP-05."
+name: sdlc-release
+description: "Runs the release stage as A8: writes CI and deploy workflows, CHANGELOG.md and the release checklist under docs/sdlc/release/. Use when the user types /sdlc-release or asks to run that stage."
 ---
 
 1. Read docs/sdlc/kanban.md. If the item is not in this stage's entry column, stop. Say which column it is in, which checkpoint is OPEN or not yet recorded, and tell the user to run /sdlc-advance. This stage's entry column: **Release Ready**.

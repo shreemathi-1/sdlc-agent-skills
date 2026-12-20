@@ -20,6 +20,7 @@ Branch, commit or PR request
 2. Commit with a conventional message.
 3. Open the PR.
 4. Read CI status. Only A1 commits docs/sdlc/kanban.md
+5. Commits and PRs use the repo's git user. Never add Co-Authored-By, Generated-with or any AI attribution line.
 ## Output (writes)
 Branch, commit, PR link, CI status
 ## Save path

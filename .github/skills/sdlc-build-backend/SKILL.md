@@ -1,6 +1,6 @@
 ---
-mode: agent
-description: "A6 Build (backend) stage: migrations, endpoints, validation, seed data, container config for one task."
+name: sdlc-build-backend
+description: "Runs the build-backend stage as A6: writes migrations, endpoints, validation, seed data and deploy config under backend/. Use when the user types /sdlc-build-backend or asks to run that stage."
 ---
 
 1. Read docs/sdlc/kanban.md. If the item is not in this stage's entry column, stop. Say which column it is in, which checkpoint is OPEN or not yet recorded, and tell the user to run /sdlc-advance. This stage's entry column: **In Progress**.

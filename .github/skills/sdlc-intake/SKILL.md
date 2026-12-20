@@ -1,6 +1,6 @@
 ---
-mode: agent
-description: "A1 intake: record a new input from docs/sdlc/inputs/<ID>/ on the board and route it to A2."
+name: sdlc-intake
+description: "Runs the intake stage as A1: records a new input on the board in Backlog and routes it to A2. Use when the user types /sdlc-intake or asks to run that stage."
 ---
 
 Act as agent A1 (Orchestrator).

@@ -13,7 +13,7 @@ required:
   - git.default_branch
 # Not required at bootstrap (set after CP-03): project.stack, commands.*, coverage_threshold
 project:
-  name: TBD
+  name: ShoppingKart
   platform: web            # web | mobile | both
   stack: TBD               # set after CP-03 (e.g. react+node, flutter+fastapi)
 approvers:                 # PROPOSED roles; put real names

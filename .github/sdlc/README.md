@@ -1,12 +1,12 @@
 # SDLC agent system (phase 1)
 
-An SDLC run by 8 Copilot agents (A1–A8) through 77 skills, 12 prompts and human checkpoints.
+An SDLC run by 8 Copilot agents (A1–A8) through 89 skills (77 SDLC skills + 12 `sdlc-*` stage commands) and human checkpoints.
 Rules and the folder map: `.github/copilot-instructions.md`. Skill index: `.github/skills/README.md`.
 
 ## Install
 
-1. Copy the whole `.github/` folder into the target repository (agents, skills, prompts, instructions, sdlc).
-2. Open the repository in VS Code with GitHub Copilot. The prompts appear as `/sdlc-*` slash commands in chat.
+1. Copy the whole `.github/` folder into the target repository (agents, skills, instructions, sdlc).
+2. Open the repository in VS Code with GitHub Copilot. The `sdlc-*` skills appear as `/sdlc-*` slash commands in chat.
 
 ## Fill the config
 
@@ -19,7 +19,7 @@ Agents read this file; they never write it. Bootstrap stops while any required k
 1. `/sdlc-bootstrap` — validates the config and creates `docs/sdlc/` with the kanban board.
 2. Drop a story, epic or screenshots into `docs/sdlc/inputs/<ID>/`.
 3. `/sdlc-intake` — records the item in Backlog and routes it to A2.
-4. Then one stage prompt per chat, in stage order: `/sdlc-understand`, `/sdlc-plan-design`, `/sdlc-plan-architecture`,
+4. Then one stage command per chat, in stage order: `/sdlc-understand`, `/sdlc-plan-design`, `/sdlc-plan-architecture`,
    `/sdlc-build-backend`, `/sdlc-build-frontend`, `/sdlc-verify-tests`, `/sdlc-verify-review`, `/sdlc-release`.
 5. `/sdlc-verify-output` — run in a fresh chat before each handoff to verify one output file against its inputs (R4).
 
@@ -31,7 +31,7 @@ A stage ends with a checkpoint file in `docs/sdlc/checkpoints/` at Status OPEN. 
    Status (APPROVED or REJECTED), Decided by (their name), Date and Decision.
 2. **Run `/sdlc-advance`**: A1 records the decision as a History row in `docs/sdlc/kanban.md`, runs the stage gate
    and moves the item to the next column if every exit criterion passes.
-3. **Run the next stage prompt** that `/sdlc-advance` names (or re-run the same stage prompt after a REJECTED decision).
+3. **Run the next stage command** that `/sdlc-advance` names (or re-run the same stage command after a REJECTED decision).
 
 ## Templates
 

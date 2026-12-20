@@ -1,6 +1,6 @@
 ---
-mode: agent
-description: "A7 Verify (tests) stage: test plan, tests, traceability, results, quality summary; request CP-04."
+name: sdlc-verify-tests
+description: "Runs the verify-tests stage as A7: writes tests, traceability, results and the quality summary under docs/sdlc/tests/. Use when the user types /sdlc-verify-tests or asks to run that stage."
 ---
 
 1. Read docs/sdlc/kanban.md. If the item is not in this stage's entry column, stop. Say which column it is in, which checkpoint is OPEN or not yet recorded, and tell the user to run /sdlc-advance. This stage's entry column: **Testing**.

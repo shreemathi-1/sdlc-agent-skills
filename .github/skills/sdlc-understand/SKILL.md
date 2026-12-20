@@ -1,6 +1,6 @@
 ---
-mode: agent
-description: "A2 Understand stage: turn the input into stories, acceptance criteria, scope and a UX spec; request CP-01."
+name: sdlc-understand
+description: "Runs the understand stage as A2: writes stories, acceptance criteria, scope and UX spec under docs/sdlc/stories/<ID>/. Use when the user types /sdlc-understand or asks to run that stage."
 ---
 
 1. Read docs/sdlc/kanban.md. If the item is not in this stage's entry column, stop. Say which column it is in, which checkpoint is OPEN or not yet recorded, and tell the user to run /sdlc-advance. This stage's entry column: **Backlog**.

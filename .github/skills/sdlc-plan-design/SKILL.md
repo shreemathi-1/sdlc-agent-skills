@@ -1,6 +1,6 @@
 ---
-mode: agent
-description: "A3 Plan (design) stage: UI baseline or extracted design, layout plan, tokens, component specs; toward CP-02."
+name: sdlc-plan-design
+description: "Runs the plan-design stage as A3: writes UI baseline, layout plan, tokens and component specs under docs/sdlc/design/<ID>/. Use when the user types /sdlc-plan-design or asks to run that stage."
 ---
 
 1. Read docs/sdlc/kanban.md. If the item is not in this stage's entry column, stop. Say which column it is in, which checkpoint is OPEN or not yet recorded, and tell the user to run /sdlc-advance. This stage's entry column: **Ready**.
