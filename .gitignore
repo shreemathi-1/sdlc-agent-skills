@@ -1,0 +1,62 @@
+# OS and editors
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+
+# Secrets and environment (never commit values; templates are fine)
+.env
+.env.*
+!.env.example
+!.env.template
+*.pem
+*.key
+*.p12
+*.keystore
+*.jks
+*.mobileprovision
+google-services.json
+GoogleService-Info.plist
+
+# Node / web
+node_modules/
+dist/
+build/
+.next/
+.nuxt/
+.cache/
+coverage/
+*.log
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+
+# Mobile
+ios/Pods/
+ios/build/
+android/.gradle/
+android/build/
+android/app/build/
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+
+# Tests and tools
+test-results/
+playwright-report/
+tests/visual/__diff__/
+
+# SDLC scratch
+dry-run/
