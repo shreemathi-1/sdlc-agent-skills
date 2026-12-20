@@ -19,11 +19,13 @@ Skills used: a1-project-bootstrap
 
 | ID | Title | Column | Awaiting approval |
 |---|---|---|---|
+| T-01 | Product catalogue and shopping cart (web) | Backlog | none |
 
 ## History
 
 | Date | Item | From | To | Agent | Evidence | Approval |
 |---|---|---|---|---|---|---|
+| 2026-12-20 | T-01 | none | Backlog | A1 | docs/sdlc/inputs/T-01/story.md | none |
 
 ## Checkpoints raised
 
